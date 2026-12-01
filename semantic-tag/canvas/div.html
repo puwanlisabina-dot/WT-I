@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>HTML5 Canvas</h1>
+    <canvas
+    id="myCanvas"
+    width="300" height="150" style="border:1px solid brown;"></canvas>
+<script>
+    const canvas = document.getElementById("myCanvas")
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle="black";
+    ctx.fillRect(50, 50, 100, 75);
+    ctx.beginPath();
+    ctx.arc(150,75,40,0,2 * Math.PI* 2);
+    ctx.fillstyle="green";
+    ctx.fill()
+</script>
+    
+</body>
+</html>
